@@ -3,16 +3,86 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Player Characters</title>
+  <title>Tevian — Character Sheet</title>
   <style>
-    .portrait-large { width: 160px; height: 160px; object-fit: cover; border-radius: 8px; }
-table { border-collapse: collapse; }
-th, td { border: 1px solid #ccc; padding: 6px 12px; text-align: center; }
+    body {
+      font-family: sans-serif;
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+      line-height: 1.6;
+      color: #222;
+      background: #faf8f3;
+    }
+    nav a { margin-right: 16px; }
+    a { color: #7a4b1e; }
+
+    .sheet-header {
+      display: flex;
+      gap: 20px;
+      align-items: flex-start;
+      border-bottom: 2px solid #d8c9a8;
+      padding-bottom: 20px;
+      margin-bottom: 24px;
+    }
+    .sheet-header .portrait {
+      width: 160px;
+      height: 160px;
+      object-fit: cover;
+      border-radius: 10px;
+      flex-shrink: 0;
+      border: 2px solid #d8c9a8;
+    }
+    .sheet-header h1 { margin: 0 0 6px; }
+    .sheet-header .tagline { margin: 0; color: #666; }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+    .stat {
+      background: #fff;
+      border: 1px solid #d8c9a8;
+      border-radius: 8px;
+      text-align: center;
+      padding: 8px 4px;
+    }
+    .stat .label { font-size: 12px; color: #888; letter-spacing: 1px; }
+    .stat .value { font-size: 22px; font-weight: bold; }
+    .stat .mod { font-size: 12px; color: #7a4b1e; }
+
+    .sheet-columns {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+    }
+    .sheet-block {
+      background: #fff;
+      border: 1px solid #d8c9a8;
+      border-radius: 10px;
+      padding: 16px;
+      margin-bottom: 20px;
+    }
+    .sheet-block h2 {
+      margin: 0 0 10px;
+      font-size: 18px;
+      border-bottom: 1px solid #eee;
+      padding-bottom: 6px;
+    }
+    .sheet-block ul { margin: 0; padding-left: 20px; }
+
+    /* ---- Mobile: stack everything ---- */
+    @media (max-width: 640px) {
+      .sheet-header { flex-direction: column; align-items: center; text-align: center; }
+      .sheet-header .portrait { width: 120px; height: 120px; }
+      .stats { grid-template-columns: repeat(3, 1fr); }
+      .sheet-columns { grid-template-columns: 1fr; }
+    }
   </style>
 </head>
-
 <body>
-  <h1>Тевиан Д'альмери</h1>
   <nav>
     <a href="index.html">Home</a>
     <a href="players.html">Players</a>
@@ -21,22 +91,59 @@ th, td { border: 1px solid #ccc; padding: 6px 12px; text-align: center; }
     <a href="notes.html">Notes</a>
   </nav>
 
-  <img src="images/characters/tevian.jpg" alt="Tevian portrait" class="portrait-large">
+  <header class="sheet-header">
+    <img src="images/characters/tevian.jpg" alt="Tevian portrait" class="portrait">
+    <div>
+      <h1>Tevian</h1>
+      <p class="tagline">Half-elf ranger · Level 5 · Neutral good</p>
+    </div>
+  </header>
 
-  <h2>Overview</h2>
-  <p>Half-elf ranger, level 5. ...</p>
+  <section class="stats">
+    <div class="stat"><div class="label">STR</div><div class="value">10</div><div class="mod">+0</div></div>
+    <div class="stat"><div class="label">DEX</div><div class="value">18</div><div class="mod">+4</div></div>
+    <div class="stat"><div class="label">CON</div><div class="value">12</div><div class="mod">+1</div></div>
+    <div class="stat"><div class="label">INT</div><div class="value">11</div><div class="mod">+0</div></div>
+    <div class="stat"><div class="label">WIS</div><div class="value">15</div><div class="mod">+2</div></div>
+    <div class="stat"><div class="label">CHA</div><div class="value">10</div><div class="mod">+0</div></div>
+  </section>
 
-  <h2>Stats</h2>
-  <table>
-    <tr><th>STR</th><th>DEX</th><th>CON</th><th>INT</th><th>WIS</th><th>CHA</th></tr>
-    <tr><td>10</td><td>18</td><td>12</td><td>11</td><td>15</td><td>10</td></tr>
-  </table>
-
-  <h2>Equipment</h2>
-  <ul>
-    <li>Longbow +1</li>
-    <li>Leather armor</li>
-  </ul>
+  <div class="sheet-columns">
+    <div>
+      <section class="sheet-block">
+        <h2>Combat</h2>
+        <ul>
+          <li>HP: 38 / 38</li>
+          <li>AC: 15</li>
+          <li>Speed: 30 ft</li>
+          <li>Initiative: +4</li>
+        </ul>
+      </section>
+      <section class="sheet-block">
+        <h2>Equipment</h2>
+        <ul>
+          <li>Longbow +1</li>
+          <li>Leather armor</li>
+          <li>Quiver of 40 arrows</li>
+        </ul>
+      </section>
+    </div>
+    <div>
+      <section class="sheet-block">
+        <h2>Traits &amp; Features</h2>
+        <ul>
+          <li>Favored terrain: forest</li>
+          <li>Favored enemy: beasts</li>
+          <li>Darkvision 60 ft</li>
+        </ul>
+      </section>
+      <section class="sheet-block">
+        <h2>Backstory</h2>
+        <p>Tevian grew up on the edge of the Verdant Reach and has been tracking something through the trees for years.</p>
+      </section>
+    </div>
+  </div>
 
   <p><a href="players.html">← Back to all characters</a></p>
 </body>
+</html>
