@@ -53,43 +53,30 @@
   background: #fff;
   border: 1px solid #d8c9a8;
   border-radius: 8px;
-  text-align: center;
-  padding: 8px 4px 0;
+  text-align: left;
+  padding: 8px 10px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.stat-text {
   display: flex;
   flex-direction: column;
-  align-items: center;
+  line-height: 1.2;
 }
 
 .stat .label { font-size: 12px; color: #888; letter-spacing: 1px; }
-.stat .value { font-size: 22px; font-weight: bold; line-height: 1.2; }
-
-.stats {
-  display: grid;
-  grid-template-columns: repeat(6, 1fr);
-  gap: 10px;
-  margin-bottom: 24px;
-}
-
-.stat {
-  background: #fff;
-  border: 1px solid #d8c9a8;
-  border-radius: 8px;
-  text-align: center;
-  padding: 8px 4px 0;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-}
-
-.stat .label { font-size: 12px; color: #888; letter-spacing: 1px; }
-.stat .value { font-size: 22px; font-weight: bold; line-height: 1.2; }
+.stat .value { font-size: 22px; font-weight: bold; }
 
 .stat .cog {
   position: relative;
-  width: 44px;
-  height: 44px;
-  margin-top: 6px;
-  margin-bottom: 2px;
+  width: 38px;
+  height: 38px;
+  margin: 0; /* remove the old top/bottom margins */
+  flex-shrink: 0;
 }
 .stat .cog svg {
   width: 100%;
@@ -224,144 +211,155 @@
     </div>
   </header>
 
- <section class="stats">
-  <div class="stat">
+<div class="stat">
+  <div class="stat-text">
     <div class="label">СИЛ</div>
     <div class="value">10</div>
-    <div class="cog">
-      <svg viewBox="0 0 100 100" aria-hidden="true">
-  <g fill="#7a4b1e" transform="translate(50,50)">
-    <rect x="-8" y="-46" width="16" height="20" rx="2"/>
-    <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(36)"/>
-    <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(72)"/>
-    <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(108)"/>
-    <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(144)"/>
-    <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(180)"/>
-    <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(216)"/>
-    <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(252)"/>
-    <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(288)"/>
-    <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(324)"/>
-    <circle cx="0" cy="0" r="30"/>
-  </g>
-</svg>
-      <span class="cog-text">+0</span>
-    </div>
   </div>
+  <div class="cog">
+    <svg viewBox="0 0 100 100" aria-hidden="true">
+      <g fill="#7a4b1e" transform="translate(50,50)">
+        <rect x="-8" y="-46" width="16" height="20" rx="2"/>
+        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(36)"/>
+        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(72)"/>
+        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(108)"/>
+        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(144)"/>
+        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(180)"/>
+        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(216)"/>
+        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(252)"/>
+        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(288)"/>
+        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(324)"/>
+        <circle cx="0" cy="0" r="30"/>
+      </g>
+    </svg>
+    <span class="cog-text">+0</span>
+  </div>
+</div>
 
-  <div class="stat">
+ <div class="stat">
+  <div class="stat-text">
     <div class="label">ЛОВ</div>
     <div class="value">14</div>
-    <div class="cog">
-      <svg viewBox="0 0 100 100" aria-hidden="true">
-  <g fill="#7a4b1e" transform="translate(50,50)">
-    <rect x="-8" y="-46" width="16" height="20" rx="2"/>
-    <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(36)"/>
-    <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(72)"/>
-    <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(108)"/>
-    <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(144)"/>
-    <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(180)"/>
-    <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(216)"/>
-    <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(252)"/>
-    <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(288)"/>
-    <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(324)"/>
-    <circle cx="0" cy="0" r="30"/>
-  </g>
-</svg>
-      <span class="cog-text">+2</span>
-    </div>
   </div>
+  <div class="cog">
+    <svg viewBox="0 0 100 100" aria-hidden="true">
+      <g fill="#7a4b1e" transform="translate(50,50)">
+        <rect x="-8" y="-46" width="16" height="20" rx="2"/>
+        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(36)"/>
+        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(72)"/>
+        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(108)"/>
+        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(144)"/>
+        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(180)"/>
+        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(216)"/>
+        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(252)"/>
+        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(288)"/>
+        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(324)"/>
+        <circle cx="0" cy="0" r="30"/>
+      </g>
+    </svg>
+    <span class="cog-text">+2</span>
+  </div>
+</div>
 
   <div class="stat">
+  <div class="stat-text">
     <div class="label">ТЕЛ</div>
     <div class="value">12</div>
-    <div class="cog">
-     <svg viewBox="0 0 100 100" aria-hidden="true">
-  <g fill="#7a4b1e" transform="translate(50,50)">
-    <rect x="-8" y="-46" width="16" height="20" rx="2"/>
-    <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(36)"/>
-    <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(72)"/>
-    <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(108)"/>
-    <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(144)"/>
-    <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(180)"/>
-    <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(216)"/>
-    <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(252)"/>
-    <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(288)"/>
-    <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(324)"/>
-    <circle cx="0" cy="0" r="30"/>
-  </g>
-</svg>
-      <span class="cog-text">+1</span>
-    </div>
   </div>
+  <div class="cog">
+    <svg viewBox="0 0 100 100" aria-hidden="true">
+      <g fill="#7a4b1e" transform="translate(50,50)">
+        <rect x="-8" y="-46" width="16" height="20" rx="2"/>
+        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(36)"/>
+        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(72)"/>
+        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(108)"/>
+        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(144)"/>
+        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(180)"/>
+        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(216)"/>
+        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(252)"/>
+        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(288)"/>
+        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(324)"/>
+        <circle cx="0" cy="0" r="30"/>
+      </g>
+    </svg>
+    <span class="cog-text">+1</span>
+  </div>
+</div>
 
   <div class="stat">
+  <div class="stat-text">
     <div class="label">ИНТ</div>
     <div class="value">16</div>
-    <div class="cog">
-     <svg viewBox="0 0 100 100" aria-hidden="true">
-  <g fill="#7a4b1e" transform="translate(50,50)">
-    <rect x="-8" y="-46" width="16" height="20" rx="2"/>
-    <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(36)"/>
-    <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(72)"/>
-    <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(108)"/>
-    <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(144)"/>
-    <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(180)"/>
-    <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(216)"/>
-    <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(252)"/>
-    <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(288)"/>
-    <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(324)"/>
-    <circle cx="0" cy="0" r="30"/>
-  </g>
-</svg>
-      <span class="cog-text">+3</span>
-    </div>
   </div>
+  <div class="cog">
+    <svg viewBox="0 0 100 100" aria-hidden="true">
+      <g fill="#7a4b1e" transform="translate(50,50)">
+        <rect x="-8" y="-46" width="16" height="20" rx="2"/>
+        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(36)"/>
+        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(72)"/>
+        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(108)"/>
+        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(144)"/>
+        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(180)"/>
+        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(216)"/>
+        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(252)"/>
+        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(288)"/>
+        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(324)"/>
+        <circle cx="0" cy="0" r="30"/>
+      </g>
+    </svg>
+    <span class="cog-text">+3</span>
+  </div>
+</div>
 
   <div class="stat">
+  <div class="stat-text">
     <div class="label">МУД</div>
     <div class="value">12</div>
-    <div class="cog">
-     <svg viewBox="0 0 100 100" aria-hidden="true">
-  <g fill="#7a4b1e" transform="translate(50,50)">
-    <rect x="-8" y="-46" width="16" height="20" rx="2"/>
-    <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(36)"/>
-    <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(72)"/>
-    <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(108)"/>
-    <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(144)"/>
-    <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(180)"/>
-    <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(216)"/>
-    <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(252)"/>
-    <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(288)"/>
-    <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(324)"/>
-    <circle cx="0" cy="0" r="30"/>
-  </g>
-</svg>
-      <span class="cog-text">+1</span>
-    </div>
   </div>
+  <div class="cog">
+    <svg viewBox="0 0 100 100" aria-hidden="true">
+      <g fill="#7a4b1e" transform="translate(50,50)">
+        <rect x="-8" y="-46" width="16" height="20" rx="2"/>
+        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(36)"/>
+        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(72)"/>
+        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(108)"/>
+        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(144)"/>
+        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(180)"/>
+        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(216)"/>
+        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(252)"/>
+        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(288)"/>
+        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(324)"/>
+        <circle cx="0" cy="0" r="30"/>
+      </g>
+    </svg>
+    <span class="cog-text">+1</span>
+  </div>
+</div>
 
-  <div class="stat">
+ <div class="stat">
+  <div class="stat-text">
     <div class="label">ХАР</div>
     <div class="value">12</div>
-    <div class="cog">
-    <svg viewBox="0 0 100 100" aria-hidden="true">
-  <g fill="#7a4b1e" transform="translate(50,50)">
-    <rect x="-8" y="-46" width="16" height="20" rx="2"/>
-    <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(36)"/>
-    <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(72)"/>
-    <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(108)"/>
-    <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(144)"/>
-    <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(180)"/>
-    <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(216)"/>
-    <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(252)"/>
-    <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(288)"/>
-    <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(324)"/>
-    <circle cx="0" cy="0" r="30"/>
-  </g>
-</svg>
-      <span class="cog-text">+1</span>
-    </div>
   </div>
+  <div class="cog">
+    <svg viewBox="0 0 100 100" aria-hidden="true">
+      <g fill="#7a4b1e" transform="translate(50,50)">
+        <rect x="-8" y="-46" width="16" height="20" rx="2"/>
+        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(36)"/>
+        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(72)"/>
+        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(108)"/>
+        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(144)"/>
+        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(180)"/>
+        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(216)"/>
+        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(252)"/>
+        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(288)"/>
+        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(324)"/>
+        <circle cx="0" cy="0" r="30"/>
+      </g>
+    </svg>
+    <span class="cog-text">+1</span>
+  </div>
+</div>
 </section>
   
 <div class="compact-pair">
