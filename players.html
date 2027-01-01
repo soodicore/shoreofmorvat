@@ -7,15 +7,32 @@
   <style>
     body { font-family: sans-serif; max-width: 800px; margin: 40px auto; padding: 0 20px; line-height: 1.6; }
     nav a { margin-right: 16px; }
-   .character-list {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  .character-list {
+  display: flex;
+  flex-direction: column;
   gap: 20px;
 }
-  .character-card { display: flex; flex-direction: row; gap: 12px; align-items: flex-start; border: 1px solid #ddd; border-radius: 10px; padding: 14px; }
-    .portrait { width: 70px; height: 70px; object-fit: cover; border-radius: 8px; flex-shrink: 0; }
-    .character-info h2 { margin: 0 0 6px; }
-    .character-info p { margin: 0; }
+  .character-card {
+  display: flex;
+  align-items: stretch;
+  gap: 16px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 0;
+  overflow: hidden;
+}
+    .portrait {
+  width: 140px;
+  height: auto;
+  object-fit: cover;
+  flex-shrink: 0;
+  display: block;
+}
+    .character-info {
+  padding: 14px 16px 14px 0;
+}
+.character-info h2 { margin: 0 0 6px; }
+.character-info p { margin: 0; }
   </style>
 </head>
   
