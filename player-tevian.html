@@ -42,16 +42,50 @@
       gap: 10px;
       margin-bottom: 24px;
     }
-    .stat {
-      background: #fff;
-      border: 1px solid #d8c9a8;
-      border-radius: 8px;
-      text-align: center;
-      padding: 8px 4px;
-    }
-    .stat .label { font-size: 12px; color: #888; letter-spacing: 1px; }
-    .stat .value { font-size: 22px; font-weight: bold; }
-    .stat .mod { font-size: 12px; color: #7a4b1e; }
+    .stats {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.stat {
+  background: #fff;
+  border: 1px solid #d8c9a8;
+  border-radius: 8px;
+  text-align: center;
+  padding: 8px 4px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.stat .label { font-size: 12px; color: #888; letter-spacing: 1px; }
+.stat .value { font-size: 22px; font-weight: bold; line-height: 1.2; }
+
+.stat .cog {
+  position: relative;
+  width: 34px;
+  height: 34px;
+  margin-top: 4px;
+  margin-bottom: -1px;
+}
+.stat .cog svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+.stat .cog .cog-text {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: bold;
+  color: #fff;
+  line-height: 1;
+}
 
     .sheet-columns {
       display: grid;
@@ -101,12 +135,66 @@
   </header>
 
   <section class="stats">
-    <div class="stat"><div class="label">STR</div><div class="value">10</div><div class="mod">+0</div></div>
-    <div class="stat"><div class="label">DEX</div><div class="value">14</div><div class="mod">+2</div></div>
-    <div class="stat"><div class="label">CON</div><div class="value">12</div><div class="mod">+1</div></div>
-    <div class="stat"><div class="label">INT</div><div class="value">16</div><div class="mod">+3</div></div>
-    <div class="stat"><div class="label">WIS</div><div class="value">12</div><div class="mod">+1</div></div>
-    <div class="stat"><div class="label">CHA</div><div class="value">12</div><div class="mod">+1</div></div>
+    <div class="stat">
+  <div class="label">СИЛ</div>
+  <div class="value">10</div>
+  <div class="cog">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path fill="#7a4b1e" d="M19.4 13a7.5 7.5 0 0 0 0-2l2-1.6-2-3.4-2.4 1a7.5 7.5 0 0 0-1.7-1l-.4-2.5H10.9l-.4 2.5a7.5 7.5 0 0 0-1.7 1l-2.4-1-2 3.4 2 1.6a7.5 7.5 0 0 0 0 2l-2 1.6 2 3.4 2.4-1a7.5 7.5 0 0 0 1.7 1l.4 2.5h4.2l.4-2.5a7.5 7.5 0 0 0 1.7-1l2.4 1 2-3.4-2-1.6zM12 15.5A3.5 3.5 0 1 1 12 8.5a3.5 3.5 0 0 1 0 7z"/>
+    </svg>
+    <span class="cog-text">+0</span>
+  </div>
+</div>
+    <div class="stat">
+  <div class="label">ЛОВ</div>
+  <div class="value">14</div>
+  <div class="cog">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path fill="#7a4b1e" d="M19.4 13a7.5 7.5 0 0 0 0-2l2-1.6-2-3.4-2.4 1a7.5 7.5 0 0 0-1.7-1l-.4-2.5H10.9l-.4 2.5a7.5 7.5 0 0 0-1.7 1l-2.4-1-2 3.4 2 1.6a7.5 7.5 0 0 0 0 2l-2 1.6 2 3.4 2.4-1a7.5 7.5 0 0 0 1.7 1l.4 2.5h4.2l.4-2.5a7.5 7.5 0 0 0 1.7-1l2.4 1 2-3.4-2-1.6zM12 15.5A3.5 3.5 0 1 1 12 8.5a3.5 3.5 0 0 1 0 7z"/>
+    </svg>
+    <span class="cog-text">+2</span>
+  </div>
+</div>
+    <div class="stat">
+  <div class="label">ТЕЛ</div>
+  <div class="value">12</div>
+  <div class="cog">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path fill="#7a4b1e" d="M19.4 13a7.5 7.5 0 0 0 0-2l2-1.6-2-3.4-2.4 1a7.5 7.5 0 0 0-1.7-1l-.4-2.5H10.9l-.4 2.5a7.5 7.5 0 0 0-1.7 1l-2.4-1-2 3.4 2 1.6a7.5 7.5 0 0 0 0 2l-2 1.6 2 3.4 2.4-1a7.5 7.5 0 0 0 1.7 1l.4 2.5h4.2l.4-2.5a7.5 7.5 0 0 0 1.7-1l2.4 1 2-3.4-2-1.6zM12 15.5A3.5 3.5 0 1 1 12 8.5a3.5 3.5 0 0 1 0 7z"/>
+    </svg>
+    <span class="cog-text">+1</span>
+  </div>
+</div>
+    <div class="stat">
+  <div class="label">ИНТ</div>
+  <div class="value">16</div>
+  <div class="cog">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path fill="#7a4b1e" d="M19.4 13a7.5 7.5 0 0 0 0-2l2-1.6-2-3.4-2.4 1a7.5 7.5 0 0 0-1.7-1l-.4-2.5H10.9l-.4 2.5a7.5 7.5 0 0 0-1.7 1l-2.4-1-2 3.4 2 1.6a7.5 7.5 0 0 0 0 2l-2 1.6 2 3.4 2.4-1a7.5 7.5 0 0 0 1.7 1l.4 2.5h4.2l.4-2.5a7.5 7.5 0 0 0 1.7-1l2.4 1 2-3.4-2-1.6zM12 15.5A3.5 3.5 0 1 1 12 8.5a3.5 3.5 0 0 1 0 7z"/>
+    </svg>
+    <span class="cog-text">+3</span>
+  </div>
+</div>
+    <div class="stat">
+  <div class="label">МУД</div>
+  <div class="value">12</div>
+  <div class="cog">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path fill="#7a4b1e" d="M19.4 13a7.5 7.5 0 0 0 0-2l2-1.6-2-3.4-2.4 1a7.5 7.5 0 0 0-1.7-1l-.4-2.5H10.9l-.4 2.5a7.5 7.5 0 0 0-1.7 1l-2.4-1-2 3.4 2 1.6a7.5 7.5 0 0 0 0 2l-2 1.6 2 3.4 2.4-1a7.5 7.5 0 0 0 1.7 1l.4 2.5h4.2l.4-2.5a7.5 7.5 0 0 0 1.7-1l2.4 1 2-3.4-2-1.6zM12 15.5A3.5 3.5 0 1 1 12 8.5a3.5 3.5 0 0 1 0 7z"/>
+    </svg>
+    <span class="cog-text">+1</span>
+  </div>
+</div>
+    <div class="stat">
+  <div class="label">ХАР</div>
+  <div class="value">12</div>
+  <div class="cog">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path fill="#7a4b1e" d="M19.4 13a7.5 7.5 0 0 0 0-2l2-1.6-2-3.4-2.4 1a7.5 7.5 0 0 0-1.7-1l-.4-2.5H10.9l-.4 2.5a7.5 7.5 0 0 0-1.7 1l-2.4-1-2 3.4 2 1.6a7.5 7.5 0 0 0 0 2l-2 1.6 2 3.4 2.4-1a7.5 7.5 0 0 0 1.7 1l.4 2.5h4.2l.4-2.5a7.5 7.5 0 0 0 1.7-1l2.4 1 2-3.4-2-1.6zM12 15.5A3.5 3.5 0 1 1 12 8.5a3.5 3.5 0 0 1 0 7z"/>
+    </svg>
+    <span class="cog-text">+1</span>
+  </div>
+</div>
   </section>
 
   <div class="sheet-columns">
