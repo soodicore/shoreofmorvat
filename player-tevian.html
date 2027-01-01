@@ -129,12 +129,43 @@
     }
     .sheet-block ul { margin: 0; padding-left: 20px; }
 
+.proficiency-list {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+  columns: 2;
+  column-gap: 16px;
+}
+.proficiency-list li {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 2px 0;
+  break-inside: avoid;
+  font-size: 14px;
+}
+.proficiency-list strong {
+  margin-left: auto;
+  color: #7a4b1e;
+}
+.prof-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  border: 1px solid #7a4b1e;
+  flex-shrink: 0;
+}
+.prof-active {
+  background: #7a4b1e;
+}
+    
     /* ---- Mobile: stack everything ---- */
     @media (max-width: 640px) {
       .sheet-header { flex-direction: column; align-items: center; text-align: center; }
       .sheet-header .portrait { width: 120px; height: 120px; }
       .stats { grid-template-columns: repeat(3, 1fr); }
       .sheet-columns { grid-template-columns: 1fr; }
+      .proficiency-list { columns: 1; }
     }
   </style>
 </head>
@@ -296,6 +327,42 @@
   </div>
 </section>
 
+<section class="sheet-block">
+  <h2>Saving Throws</h2>
+  <ul class="proficiency-list">
+    <li><span class="prof-dot"></span> STR <strong>+0</strong></li>
+    <li><span class="prof-dot prof-active"></span> DEX <strong>+6</strong></li>
+    <li><span class="prof-dot"></span> CON <strong>+1</strong></li>
+    <li><span class="prof-dot"></span> INT <strong>+3</strong></li>
+    <li><span class="prof-dot prof-active"></span> WIS <strong>+4</strong></li>
+    <li><span class="prof-dot"></span> CHA <strong>+1</strong></li>
+  </ul>
+</section>
+
+<section class="sheet-block">
+  <h2>Skills</h2>
+  <ul class="proficiency-list">
+    <li><span class="prof-dot"></span> Acrobatics (DEX) <strong>+4</strong></li>
+    <li><span class="prof-dot"></span> Animal Handling (WIS) <strong>+2</strong></li>
+    <li><span class="prof-dot"></span> Arcana (INT) <strong>+6</strong></li>
+    <li><span class="prof-dot prof-active"></span> Athletics (STR) <strong>+3</strong></li>
+    <li><span class="prof-dot"></span> Deception (CHA) <strong>+1</strong></li>
+    <li><span class="prof-dot"></span> History (INT) <strong>+3</strong></li>
+    <li><span class="prof-dot prof-active"></span> Insight (WIS) <strong>+4</strong></li>
+    <li><span class="prof-dot"></span> Intimidation (CHA) <strong>+1</strong></li>
+    <li><span class="prof-dot"></span> Investigation (INT) <strong>+6</strong></li>
+    <li><span class="prof-dot prof-active"></span> Medicine (WIS) <strong>+4</strong></li>
+    <li><span class="prof-dot"></span> Nature (INT) <strong>+3</strong></li>
+    <li><span class="prof-dot"></span> Perception (WIS) <strong>+4</strong></li>
+    <li><span class="prof-dot"></span> Performance (CHA) <strong>+1</strong></li>
+    <li><span class="prof-dot"></span> Persuasion (CHA) <strong>+1</strong></li>
+    <li><span class="prof-dot"></span> Religion (INT) <strong>+3</strong></li>
+    <li><span class="prof-dot"></span> Sleight of Hand (DEX) <strong>+4</strong></li>
+    <li><span class="prof-dot"></span> Stealth (DEX) <strong>+4</strong></li>
+    <li><span class="prof-dot prof-active"></span> Survival (WIS) <strong>+4</strong></li>
+  </ul>
+</section>
+  
   <div class="sheet-columns">
     <div>
       <section class="sheet-block">
