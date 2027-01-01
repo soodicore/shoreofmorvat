@@ -129,34 +129,31 @@
     }
     .sheet-block ul { margin: 0; padding-left: 20px; }
 
-.proficiency-list {
-  list-style: none;
-  padding-left: 0;
-  margin: 0;
-  columns: 2;
-  column-gap: 16px;
+.compact-pair {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 12px;
+  align-items: start;
 }
-.proficiency-list li {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  padding: 2px 0;
-  break-inside: avoid;
-  font-size: 14px;
+.compact-pair .sheet-block {
+  padding: 10px 12px;
+  margin-bottom: 0;
 }
-.proficiency-list strong {
-  margin-left: auto;
-  color: #7a4b1e;
+.compact-pair h2 {
+  font-size: 15px;
+  margin-bottom: 6px;
 }
-.prof-dot {
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  border: 1px solid #7a4b1e;
-  flex-shrink: 0;
+.compact-pair .proficiency-list {
+  columns: 1;
+  font-size: 12px;
 }
-.prof-active {
-  background: #7a4b1e;
+.compact-pair .proficiency-list li {
+  padding: 1px 0;
+  gap: 5px;
+}
+.compact-pair .prof-dot {
+  width: 6px;
+  height: 6px;
 }
     
     /* ---- Mobile: stack everything ---- */
@@ -165,7 +162,19 @@
       .sheet-header .portrait { width: 120px; height: 120px; }
       .stats { grid-template-columns: repeat(3, 1fr); }
       .sheet-columns { grid-template-columns: 1fr; }
-      .proficiency-list { columns: 1; }
+      .compact-pair {
+  grid-template-columns: 1fr 1.8fr;
+  gap: 8px;
+}
+.compact-pair .sheet-block {
+  padding: 8px 8px;
+}
+.compact-pair h2 {
+  font-size: 13px;
+}
+.compact-pair .proficiency-list {
+  font-size: 11px;
+}
     }
   </style>
 </head>
@@ -326,7 +335,8 @@
     </div>
   </div>
 </section>
-
+  
+<div class="compact-pair">
 <section class="sheet-block">
   <h2>Saving Throws</h2>
   <ul class="proficiency-list">
@@ -362,6 +372,7 @@
     <li><span class="prof-dot prof-active"></span> Survival (WIS) <strong>+4</strong></li>
   </ul>
 </section>
+</div>
   
   <div class="sheet-columns">
     <div>
