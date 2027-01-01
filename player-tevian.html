@@ -172,7 +172,12 @@
 }
     
     /* ---- Mobile: stack everything ---- */
-    @media (max-width: 640px) {
+   @media (max-width: 640px) {
+  .stat { padding: 6px 8px; gap: 4px; }
+  .stat .value { font-size: 18px; }
+  .stat .cog { width: 30px; height: 30px; }
+  .stat .cog .cog-text { font-size: 9px; }
+}
       .sheet-header { flex-direction: column; align-items: center; text-align: center; }
       .sheet-header .portrait { width: 120px; height: 120px; }
       .stats { grid-template-columns: repeat(3, 1fr); }
