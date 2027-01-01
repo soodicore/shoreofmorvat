@@ -7,8 +7,19 @@
   <style>
     body { font-family: sans-serif; max-width: 800px; margin: 40px auto; padding: 0 20px; line-height: 1.6; }
     nav a { margin-right: 16px; }
-    .character-list { display: flex; flex-direction: column; gap: 20px; }
-    .character-card { display: flex; gap: 16px; align-items: flex-start; }
+   .character-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+    .character-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 14px;
+}
     .portrait { width: 90px; height: 90px; object-fit: cover; border-radius: 8px; flex-shrink: 0; }
     .character-info h2 { margin: 0 0 6px; }
     .character-info p { margin: 0; }
