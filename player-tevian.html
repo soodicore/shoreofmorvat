@@ -42,59 +42,53 @@
       gap: 10px;
       margin-bottom: 24px;
     }
-    .stats {
-  display: grid;
-  grid-template-columns: repeat(6, 1fr);
-  gap: 10px;
-  margin-bottom: 24px;
-}
 
-.stat {
-  background: #fff;
-  border: 1px solid #d8c9a8;
-  border-radius: 8px;
-  text-align: left;
-  padding: 8px 10px;
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px;
-}
+    .stat {
+      background: #fff;
+      border: 1px solid #d8c9a8;
+      border-radius: 8px;
+      text-align: left;
+      padding: 8px 10px;
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
 
-.stat-text {
-  display: flex;
-  flex-direction: column;
-  line-height: 1.2;
-}
+    .stat-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.2;
+    }
 
-.stat .label { font-size: 12px; color: #888; letter-spacing: 1px; }
-.stat .value { font-size: 22px; font-weight: bold; }
+    .stat .label { font-size: 12px; color: #888; letter-spacing: 1px; }
+    .stat .value { font-size: 22px; font-weight: bold; }
 
-.stat .cog {
-  position: relative;
-  width: 38px;
-  height: 38px;
-  margin: 0; /* remove the old top/bottom margins */
-  flex-shrink: 0;
-}
-.stat .cog svg {
-  width: 100%;
-  height: 100%;
-  display: block;
-}
-.stat .cog .cog-text {
-  position: absolute;
-  inset: 0;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 11px;
-  font-weight: bold;
-  color: #fff;
-  line-height: 1;
-  z-index: 1;
-}
+    .stat .cog {
+      position: relative;
+      width: 38px;
+      height: 38px;
+      margin: 0;
+      flex-shrink: 0;
+    }
+    .stat .cog svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+    .stat .cog .cog-text {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 11px;
+      font-weight: bold;
+      color: #fff;
+      line-height: 1;
+      z-index: 1;
+    }
 
     .sheet-columns {
       display: grid;
@@ -117,84 +111,79 @@
     .sheet-block ul { margin: 0; padding-left: 20px; }
 
     .sheet-block ul.proficiency-list {
-  padding-left: 0;
-  margin-left: 0;
-}
-.compact-pair {
-  display: grid;
-  grid-template-columns: 1fr 2fr;
-  gap: 12px;
-  align-items: start;
-}
-.compact-pair .sheet-block {
-  padding: 10px 12px;
-  margin-bottom: 0;
-}
-.compact-pair h2 {
-  font-size: 15px;
-  margin-bottom: 6px;
-}
-.proficiency-list {
-  list-style: none;
-  padding-left: 0;
-  margin: 0;
-  columns: 2;
-  column-gap: 24px;
-}
-.compact-pair .proficiency-list {
-  /* keep 2 columns on desktop for skills, 1 for saving throws */
-  font-size: 13px;
-}
-.compact-pair > section:first-child .proficiency-list {
-  columns: 1;
-}
-.proficiency-list li {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  padding: 2px 0;
-  break-inside: avoid;
-}
-.proficiency-list strong {
-  margin-left: auto;
-  color: #7a4b1e;
-  font-weight: bold;
-}
-.prof-dot {
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  border: 1px solid #7a4b1e;
-  flex-shrink: 0;
-}
-.prof-active {
-  background: #7a4b1e;
-}
-    
+      padding-left: 0;
+      margin-left: 0;
+    }
+
+    .compact-pair {
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+      gap: 12px;
+      align-items: start;
+      margin-bottom: 20px;
+    }
+    .compact-pair .sheet-block {
+      padding: 10px 12px;
+      margin-bottom: 0;
+    }
+    .compact-pair h2 {
+      font-size: 15px;
+      margin-bottom: 6px;
+    }
+
+    .proficiency-list {
+      list-style: none;
+      padding-left: 0;
+      margin: 0;
+      columns: 2;
+      column-gap: 24px;
+    }
+    .compact-pair .proficiency-list {
+      font-size: 13px;
+    }
+    .compact-pair > section:first-child .proficiency-list {
+      columns: 1;
+    }
+    .proficiency-list li {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      padding: 2px 0;
+      break-inside: avoid;
+    }
+    .proficiency-list strong {
+      margin-left: auto;
+      color: #7a4b1e;
+      font-weight: bold;
+    }
+    .prof-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      border: 1px solid #7a4b1e;
+      flex-shrink: 0;
+    }
+    .prof-active {
+      background: #7a4b1e;
+    }
+
     /* ---- Mobile: stack everything ---- */
-   @media (max-width: 640px) {
-  .stat { padding: 6px 8px; gap: 4px; }
-  .stat .value { font-size: 18px; }
-  .stat .cog { width: 30px; height: 30px; }
-  .stat .cog .cog-text { font-size: 9px; }
-}
+    @media (max-width: 640px) {
       .sheet-header { flex-direction: column; align-items: center; text-align: center; }
       .sheet-header .portrait { width: 120px; height: 120px; }
+
       .stats { grid-template-columns: repeat(3, 1fr); }
+      .stat { padding: 6px 8px; gap: 4px; }
+      .stat .value { font-size: 18px; }
+      .stat .cog { width: 30px; height: 30px; }
+      .stat .cog .cog-text { font-size: 9px; }
+
       .sheet-columns { grid-template-columns: 1fr; }
-      .proficiency-list {
-  columns: 1 !important;
-}
-.compact-pair {
-  grid-template-columns: 1fr 1.5fr;
-  gap: 8px;
-}
-.compact-pair .sheet-block {
-  padding: 8px;
-}
-.compact-pair h2 {
-  font-size: 13px;
-}
+
+      .proficiency-list { columns: 1 !important; }
+      .compact-pair { grid-template-columns: 1fr 1.5fr; gap: 8px; }
+      .compact-pair .sheet-block { padding: 8px; }
+      .compact-pair h2 { font-size: 13px; }
     }
   </style>
 </head>
@@ -216,195 +205,196 @@
     </div>
   </header>
 
-<div class="stat">
-  <div class="stat-text">
-    <div class="label">СИЛ</div>
-    <div class="value">10</div>
-  </div>
-  <div class="cog">
-    <svg viewBox="0 0 100 100" aria-hidden="true">
-      <g fill="#7a4b1e" transform="translate(50,50)">
-        <rect x="-8" y="-46" width="16" height="20" rx="2"/>
-        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(36)"/>
-        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(72)"/>
-        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(108)"/>
-        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(144)"/>
-        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(180)"/>
-        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(216)"/>
-        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(252)"/>
-        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(288)"/>
-        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(324)"/>
-        <circle cx="0" cy="0" r="30"/>
-      </g>
-    </svg>
-    <span class="cog-text">+0</span>
-  </div>
-</div>
+  <section class="stats">
+    <div class="stat">
+      <div class="stat-text">
+        <div class="label">СИЛ</div>
+        <div class="value">10</div>
+      </div>
+      <div class="cog">
+        <svg viewBox="0 0 100 100" aria-hidden="true">
+          <g fill="#7a4b1e" transform="translate(50,50)">
+            <rect x="-8" y="-46" width="16" height="20" rx="2"/>
+            <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(36)"/>
+            <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(72)"/>
+            <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(108)"/>
+            <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(144)"/>
+            <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(180)"/>
+            <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(216)"/>
+            <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(252)"/>
+            <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(288)"/>
+            <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(324)"/>
+            <circle cx="0" cy="0" r="30"/>
+          </g>
+        </svg>
+        <span class="cog-text">+0</span>
+      </div>
+    </div>
 
- <div class="stat">
-  <div class="stat-text">
-    <div class="label">ЛОВ</div>
-    <div class="value">14</div>
-  </div>
-  <div class="cog">
-    <svg viewBox="0 0 100 100" aria-hidden="true">
-      <g fill="#7a4b1e" transform="translate(50,50)">
-        <rect x="-8" y="-46" width="16" height="20" rx="2"/>
-        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(36)"/>
-        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(72)"/>
-        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(108)"/>
-        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(144)"/>
-        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(180)"/>
-        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(216)"/>
-        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(252)"/>
-        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(288)"/>
-        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(324)"/>
-        <circle cx="0" cy="0" r="30"/>
-      </g>
-    </svg>
-    <span class="cog-text">+2</span>
-  </div>
-</div>
+    <div class="stat">
+      <div class="stat-text">
+        <div class="label">ЛОВ</div>
+        <div class="value">14</div>
+      </div>
+      <div class="cog">
+        <svg viewBox="0 0 100 100" aria-hidden="true">
+          <g fill="#7a4b1e" transform="translate(50,50)">
+            <rect x="-8" y="-46" width="16" height="20" rx="2"/>
+            <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(36)"/>
+            <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(72)"/>
+            <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(108)"/>
+            <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(144)"/>
+            <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(180)"/>
+            <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(216)"/>
+            <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(252)"/>
+            <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(288)"/>
+            <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(324)"/>
+            <circle cx="0" cy="0" r="30"/>
+          </g>
+        </svg>
+        <span class="cog-text">+2</span>
+      </div>
+    </div>
 
-  <div class="stat">
-  <div class="stat-text">
-    <div class="label">ТЕЛ</div>
-    <div class="value">12</div>
-  </div>
-  <div class="cog">
-    <svg viewBox="0 0 100 100" aria-hidden="true">
-      <g fill="#7a4b1e" transform="translate(50,50)">
-        <rect x="-8" y="-46" width="16" height="20" rx="2"/>
-        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(36)"/>
-        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(72)"/>
-        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(108)"/>
-        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(144)"/>
-        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(180)"/>
-        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(216)"/>
-        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(252)"/>
-        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(288)"/>
-        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(324)"/>
-        <circle cx="0" cy="0" r="30"/>
-      </g>
-    </svg>
-    <span class="cog-text">+1</span>
-  </div>
-</div>
+    <div class="stat">
+      <div class="stat-text">
+        <div class="label">ТЕЛ</div>
+        <div class="value">12</div>
+      </div>
+      <div class="cog">
+        <svg viewBox="0 0 100 100" aria-hidden="true">
+          <g fill="#7a4b1e" transform="translate(50,50)">
+            <rect x="-8" y="-46" width="16" height="20" rx="2"/>
+            <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(36)"/>
+            <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(72)"/>
+            <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(108)"/>
+            <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(144)"/>
+            <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(180)"/>
+            <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(216)"/>
+            <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(252)"/>
+            <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(288)"/>
+            <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(324)"/>
+            <circle cx="0" cy="0" r="30"/>
+          </g>
+        </svg>
+        <span class="cog-text">+1</span>
+      </div>
+    </div>
 
-  <div class="stat">
-  <div class="stat-text">
-    <div class="label">ИНТ</div>
-    <div class="value">16</div>
-  </div>
-  <div class="cog">
-    <svg viewBox="0 0 100 100" aria-hidden="true">
-      <g fill="#7a4b1e" transform="translate(50,50)">
-        <rect x="-8" y="-46" width="16" height="20" rx="2"/>
-        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(36)"/>
-        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(72)"/>
-        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(108)"/>
-        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(144)"/>
-        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(180)"/>
-        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(216)"/>
-        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(252)"/>
-        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(288)"/>
-        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(324)"/>
-        <circle cx="0" cy="0" r="30"/>
-      </g>
-    </svg>
-    <span class="cog-text">+3</span>
-  </div>
-</div>
+    <div class="stat">
+      <div class="stat-text">
+        <div class="label">ИНТ</div>
+        <div class="value">16</div>
+      </div>
+      <div class="cog">
+        <svg viewBox="0 0 100 100" aria-hidden="true">
+          <g fill="#7a4b1e" transform="translate(50,50)">
+            <rect x="-8" y="-46" width="16" height="20" rx="2"/>
+            <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(36)"/>
+            <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(72)"/>
+            <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(108)"/>
+            <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(144)"/>
+            <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(180)"/>
+            <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(216)"/>
+            <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(252)"/>
+            <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(288)"/>
+            <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(324)"/>
+            <circle cx="0" cy="0" r="30"/>
+          </g>
+        </svg>
+        <span class="cog-text">+3</span>
+      </div>
+    </div>
 
-  <div class="stat">
-  <div class="stat-text">
-    <div class="label">МУД</div>
-    <div class="value">12</div>
-  </div>
-  <div class="cog">
-    <svg viewBox="0 0 100 100" aria-hidden="true">
-      <g fill="#7a4b1e" transform="translate(50,50)">
-        <rect x="-8" y="-46" width="16" height="20" rx="2"/>
-        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(36)"/>
-        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(72)"/>
-        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(108)"/>
-        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(144)"/>
-        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(180)"/>
-        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(216)"/>
-        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(252)"/>
-        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(288)"/>
-        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(324)"/>
-        <circle cx="0" cy="0" r="30"/>
-      </g>
-    </svg>
-    <span class="cog-text">+1</span>
-  </div>
-</div>
+    <div class="stat">
+      <div class="stat-text">
+        <div class="label">МУД</div>
+        <div class="value">12</div>
+      </div>
+      <div class="cog">
+        <svg viewBox="0 0 100 100" aria-hidden="true">
+          <g fill="#7a4b1e" transform="translate(50,50)">
+            <rect x="-8" y="-46" width="16" height="20" rx="2"/>
+            <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(36)"/>
+            <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(72)"/>
+            <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(108)"/>
+            <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(144)"/>
+            <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(180)"/>
+            <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(216)"/>
+            <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(252)"/>
+            <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(288)"/>
+            <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(324)"/>
+            <circle cx="0" cy="0" r="30"/>
+          </g>
+        </svg>
+        <span class="cog-text">+1</span>
+      </div>
+    </div>
 
- <div class="stat">
-  <div class="stat-text">
-    <div class="label">ХАР</div>
-    <div class="value">12</div>
-  </div>
-  <div class="cog">
-    <svg viewBox="0 0 100 100" aria-hidden="true">
-      <g fill="#7a4b1e" transform="translate(50,50)">
-        <rect x="-8" y="-46" width="16" height="20" rx="2"/>
-        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(36)"/>
-        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(72)"/>
-        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(108)"/>
-        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(144)"/>
-        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(180)"/>
-        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(216)"/>
-        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(252)"/>
-        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(288)"/>
-        <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(324)"/>
-        <circle cx="0" cy="0" r="30"/>
-      </g>
-    </svg>
-    <span class="cog-text">+1</span>
-  </div>
-</div>
-</section>
-  
-<div class="compact-pair">
-  <section class="sheet-block">
-    <h2>СПАСБРОСКИ</h2>
-    <ul class="proficiency-list">
-      <li><span class="prof-dot"></span> СИЛ <strong>+0</strong></li>
-      <li><span class="prof-dot"></span> ЛОВ <strong>+2</strong></li>
-      <li><span class="prof-dot prof-active"></span> ТЕЛ <strong>+4</strong></li>
-      <li><span class="prof-dot prof-active"></span> ИНТ <strong>+6</strong></li>
-      <li><span class="prof-dot"></span> МУД <strong>+1</strong></li>
-      <li><span class="prof-dot"></span> ХАР <strong>+1</strong></li>
-    </ul>
+    <div class="stat">
+      <div class="stat-text">
+        <div class="label">ХАР</div>
+        <div class="value">12</div>
+      </div>
+      <div class="cog">
+        <svg viewBox="0 0 100 100" aria-hidden="true">
+          <g fill="#7a4b1e" transform="translate(50,50)">
+            <rect x="-8" y="-46" width="16" height="20" rx="2"/>
+            <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(36)"/>
+            <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(72)"/>
+            <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(108)"/>
+            <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(144)"/>
+            <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(180)"/>
+            <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(216)"/>
+            <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(252)"/>
+            <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(288)"/>
+            <rect x="-8" y="-46" width="16" height="20" rx="2" transform="rotate(324)"/>
+            <circle cx="0" cy="0" r="30"/>
+          </g>
+        </svg>
+        <span class="cog-text">+1</span>
+      </div>
+    </div>
   </section>
 
-  <section class="sheet-block">
-    <h2>НАВЫКИ</h2>
-    <ul class="proficiency-list">
-      <li><span class="prof-dot"></span> Акробатика (ЛОВ) <strong>+4</strong></li>
-      <li><span class="prof-dot"></span> Расследование (ИНТ) <strong>+6</strong></li>
-      <li><span class="prof-dot"></span> Атлетика (СИЛ) <strong>+3</strong></li>
-      <li><span class="prof-dot prof-active"></span> Восприятие (МУД) <strong>+4</strong></li>
-      <li><span class="prof-dot"></span> Выживание (МУД) <strong>+4</strong></li>
-      <li><span class="prof-dot"></span> Выступление (ХАР) <strong>+1</strong></li>
-      <li><span class="prof-dot"></span> Запугивание (ХАР) <strong>+1</strong></li>
-      <li><span class="prof-dot prof-active"></span> История (ИНТ) <strong>+3</strong></li>
-      <li><span class="prof-dot"></span> Ловкость рук (ЛОВ) <strong>+4</strong></li>
-      <li><span class="prof-dot"></span> Магия (ИНТ) <strong>+6</strong></li>
-      <li><span class="prof-dot"></span> Медицина (МУД) <strong>+4</strong></li>
-      <li><span class="prof-dot"></span> Обман (ХАР) <strong>+1</strong></li>
-      <li><span class="prof-dot"></span> Природа (ИНТ) <strong>+3</strong></li>
-      <li><span class="prof-dot"></span> Проницательность (МУД) <strong>+4</strong></li>
-      <li><span class="prof-dot"></span> Религия (ИНТ) <strong>+3</strong></li>
-      <li><span class="prof-dot"></span> Скрытность (СИЛ) <strong>+4</strong></li>
-      <li><span class="prof-dot prof-active"></span> Убеждение (ХАР) <strong>+1</strong></li>
-      <li><span class="prof-dot"></span> Уход за животными (МУД) <strong>+2</strong></li>
-    </ul>
-  </section>
-</div>
-  
+  <div class="compact-pair">
+    <section class="sheet-block">
+      <h2>СПАСБРОСКИ</h2>
+      <ul class="proficiency-list">
+        <li><span class="prof-dot"></span> СИЛ <strong>+0</strong></li>
+        <li><span class="prof-dot"></span> ЛОВ <strong>+2</strong></li>
+        <li><span class="prof-dot prof-active"></span> ТЕЛ <strong>+4</strong></li>
+        <li><span class="prof-dot prof-active"></span> ИНТ <strong>+6</strong></li>
+        <li><span class="prof-dot"></span> МУД <strong>+1</strong></li>
+        <li><span class="prof-dot"></span> ХАР <strong>+1</strong></li>
+      </ul>
+    </section>
+
+    <section class="sheet-block">
+      <h2>НАВЫКИ</h2>
+      <ul class="proficiency-list">
+        <li><span class="prof-dot"></span> Акробатика (ЛОВ) <strong>+4</strong></li>
+        <li><span class="prof-dot"></span> Расследование (ИНТ) <strong>+6</strong></li>
+        <li><span class="prof-dot"></span> Атлетика (СИЛ) <strong>+3</strong></li>
+        <li><span class="prof-dot prof-active"></span> Восприятие (МУД) <strong>+4</strong></li>
+        <li><span class="prof-dot"></span> Выживание (МУД) <strong>+4</strong></li>
+        <li><span class="prof-dot"></span> Выступление (ХАР) <strong>+1</strong></li>
+        <li><span class="prof-dot"></span> Запугивание (ХАР) <strong>+1</strong></li>
+        <li><span class="prof-dot prof-active"></span> История (ИНТ) <strong>+3</strong></li>
+        <li><span class="prof-dot"></span> Ловкость рук (ЛОВ) <strong>+4</strong></li>
+        <li><span class="prof-dot"></span> Магия (ИНТ) <strong>+6</strong></li>
+        <li><span class="prof-dot"></span> Медицина (МУД) <strong>+4</strong></li>
+        <li><span class="prof-dot"></span> Обман (ХАР) <strong>+1</strong></li>
+        <li><span class="prof-dot"></span> Природа (ИНТ) <strong>+3</strong></li>
+        <li><span class="prof-dot"></span> Проницательность (МУД) <strong>+4</strong></li>
+        <li><span class="prof-dot"></span> Религия (ИНТ) <strong>+3</strong></li>
+        <li><span class="prof-dot"></span> Скрытность (СИЛ) <strong>+4</strong></li>
+        <li><span class="prof-dot prof-active"></span> Убеждение (ХАР) <strong>+1</strong></li>
+        <li><span class="prof-dot"></span> Уход за животными (МУД) <strong>+2</strong></li>
+      </ul>
+    </section>
+  </div>
+
   <div class="sheet-columns">
     <div>
       <section class="sheet-block">
